@@ -1,0 +1,10 @@
+[project]
+name = "canvas-lint-mcp"
+version = "0.1.0"
+description = "Canvas HTML linter MCP (read-only, local cache)"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+canvas-lint-mcp = "canvas_lint_mcp.mcp_server:main"
+
